@@ -12,22 +12,21 @@
 - **ID:** <REQ-NNN - never reused, never renumbered>
 - **Status:** <current | changed | missing | dropped>
 - **Priority:** <must | should | could | won't - or the repository's own scale>
-- **Delivery:** <not started | in progress | shipped | accepted in UAT on YYYY-MM-DD>
+- **Specification state:** <unknown | unspecified | proposed | accepted | revised | retired>
+- **Implementation state:** <unknown | not_implemented | partial | implemented | out_of_alignment>
+- **Acceptance evidence:** <test / UAT result and date, or unknown>
 - **Source:** <who asked, where, when - the prompt, ticket, meeting, contract
   clause or incident. "Inferred" if nobody asked and you found it; an inferred
   requirement is confirmed at the next intake>
 - **Owner:** <who decides changes to it>
 - **Area:** <product area or feature>
 
-Status means:
-
-- **current** - in force as written.
-- **changed** - in force, reworded or reprioritized since first recorded; the
-  history below says from what, and the drift log says why.
-- **missing** - needed but never specified. The statement is a proposal until
-  the owner confirms it; it is a question in the next intake battery.
-- **dropped** - no longer wanted. Kept, with why and who decided, so it is not
-  proposed again.
+Status is the historical attention label: missing = gap requiring attention;
+changed = revision requiring review; current = contract as recorded; dropped =
+deliberately abandoned. It is not delivery evidence. The specification and
+implementation states are independent; use unknown where evidence is absent.
+Preserve old wording, identity and history; never infer delivery from status.
+The ledger validates the explicit state vocabularies.
 
 ## Statement
 

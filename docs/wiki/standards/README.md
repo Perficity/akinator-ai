@@ -8,7 +8,7 @@
 
 | Detected | Where |
 |---|---|
-| Python (59 files) | `.agents/skills/akinator/scripts/akinator_context.py`, `.agents/skills/akinator/scripts/akinator_coverage.py`, `.agents/skills/akinator/scripts/akinator_distil.py` (+56 more) |
+| Python (60 files) | `.agents/skills/akinator/scripts/akinator_context.py`, `.agents/skills/akinator/scripts/akinator_coverage.py`, `.agents/skills/akinator/scripts/akinator_distil.py` (+57 more) |
 | Shell (3 files) | `hooks/prompt-reminder.sh`, `hooks/session-start.sh`, `install.sh` |
 | PowerShell (1 file) | `install.ps1` |
 

@@ -91,20 +91,26 @@ jobs:
           python skills/everything/scripts/akinator_sensitive.py register --check
           python skills/everything/scripts/akinator_sensitive.py scan
 
-      # Every changed path in the pushed commit is traced to a record.
-      - name: Every changed path is traced
-        if: github.event_name == 'push'
-        run: python skills/everything/scripts/akinator_trace.py check --base HEAD~1
-
-      # Every version manifest agrees; on push, a change to a shipped path in
-      # the pushed commit must carry a strictly greater version and a changelog
-      # heading. See rules/16-every-shipped-change-bumps-the-version.md.
-      - name: Version discipline
+      # Compare the entire proposed PR or push, not only its final commit.
+      # For PRs checkout is the synthetic merge commit; base is its first parent.
+      # For pushes use the event's before SHA. Fail closed on missing history or
+      # a non-ancestor (force push); do not silently substitute HEAD~1.
+      - name: Verify complete change range
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
         run: |
-          python skills/everything/scripts/akinator_version.py check
-          if [ "${{ github.event_name }}" = "push" ]; then
-            python skills/everything/scripts/akinator_version.py check --base HEAD~1
+          set -eu
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            base="$PR_BASE"
+          else
+            base="$PUSH_BEFORE"
           fi
+          git rev-parse --verify "$base^{commit}"
+          git merge-base --is-ancestor "$base" HEAD
+          python skills/everything/scripts/akinator_trace.py check --base "$base"
+          python skills/everything/scripts/akinator_version.py check --base "$base"
 
       # Eleven routers, one contract. Hand-editing any of them, or changing the
       # contract without re-rendering, fails here.

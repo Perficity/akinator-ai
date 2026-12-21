@@ -4,6 +4,23 @@ Semantic versioning. A breaking change to the **behavioral contract** - the loop
 the non-negotiables, the taxonomy homes - is a major version, because target
 repositories depend on it the way they depend on an API.
 
+## [2.2.1] - 2026-12-21
+
+Candidate patch for the remediation branch; not published. Separates requirement
+specification and implementation, restores three omitted security questions,
+indexes the canonical ledger, and checks the entire PR/push change range.
+
+### Added
+
+- Independent requirement states, backward-compatible with historical labels.
+
+### Fixed
+
+- All three sensitive-data questions are standalone wiki gaps.
+- CI verifies full PR/push range; no last-commit-only fallback.
+- Current knowledge links to version history and the requirement ledger.
+- Compliance claims distinguish instruction, detection and enforcement.
+
 ## [2.2.0] - 2026-10-03
 
 Akinator is now followed on every prompt, not only at session start, and every

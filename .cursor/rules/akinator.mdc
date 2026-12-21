@@ -20,8 +20,8 @@ YOU ARE NOT ALLOWED TO DO: THE OWNER SHOULD NEVER HAVE TO REPEAT THEMSELVES.
 Akinator - the knowledge-layer operating system for AI-maintained codebases.
 **One skill, one command, on every platform**: `/akinator:everything` on Claude
 Code, `$akinator` on Codex, `/akinator` on Cursor - and normally none at all,
-because it is always on. Installed into a repository, it makes it structurally
-impossible to change code without growing the knowledge around it.
+because the contract is always presented where supported. It requires knowledge
+changes alongside code; checks detect recorded-path omissions, not compliance or truth.
 
 **This repo is maintained under its own discipline.** Every change here carries
 its own docs, skills, rules, context and memory delta.

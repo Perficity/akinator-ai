@@ -50,8 +50,8 @@ python skills/everything/scripts/akinator_version.py check --base HEAD
 - Mechanism: `tests/test_version.py` - a passing and a mutation case per
   invariant, on temporary git repositories: each manifest disagreeing in turn,
   a shipped change with no bump, a lower version, a missing heading, a bad ref.
-- Mechanism: `.github/workflows/ci.yml` - runs `check` always, and
-  `check --base HEAD~1` on push.
+- Mechanism: `.github/workflows/ci.yml` - runs the version check against the full
+  PR or push base; unknown or non-ancestor bases fail closed.
 - Type: unit and integration tests, plus CI.
 - How it fails: `check` prints each finding with the first offending path.
 - Last observed passing: 2026-10-03

@@ -17,9 +17,8 @@ operating system for AI-maintained codebases").
 
 **Positioning, from `docs/listing.md`:** against doing nothing, or against a
 hand-maintained `CLAUDE.md`/`AGENTS.md` that a team writes once and lets rot.
-The listing's own framing: "Akinator makes it structurally impossible to change
-code without growing the knowledge around it" - the differentiator is
-enforcement (a twelve-station loop, a declared knowledge delta, a coverage
+The listing requires accompanying knowledge changes; checks detect omissions
+but cannot guarantee semantic truth. The differentiator is verification (a twelve-station loop, a declared knowledge delta, a coverage
 checker with eleven mechanically verifiable invariants, review-lens vetoes)
 rather than a convention a team is trusted to follow.
 

@@ -241,8 +241,8 @@ def collect_questions(repo: Path) -> list[Item]:
 
 
 # A requirement's place in the brief is decided by its status, and nothing else
-# may outrank that order: what is missing blocks work, what changed invalidates
-# work already done, what is current is the contract, and what was dropped is
+# may outrank that historical attention order: a gap or revision needs review,
+# current is the recorded contract, and what was dropped is
 # listed only so it is not rebuilt. Strictly decreasing, so the score sort in
 # compose() reproduces the order exactly.
 REQUIREMENT_WEIGHT = {
@@ -265,6 +265,10 @@ def collect_requirements(repo: Path) -> list[Item]:
         statement = " ".join(record.fields.get("statement", "").split())
         source = " ".join(record.fields.get("source", "").split())
         parts = [_clip(statement, 200) or led.MISSING]
+        # Never infer either dimension from the historical status label.
+        for key in ("specification_state", "implementation_state"):
+            state = record.fields.get(key, "unknown").strip() or "unknown"
+            parts.append(f"**{key.replace('_', ' ').title()}:** {state}")
         for key in ("acceptance", "priority", "owner"):
             extra = " ".join(record.fields.get(key, "").split())
             if extra:

@@ -18,13 +18,13 @@ YOU ARE NOT ALLOWED TO DO: THE OWNER SHOULD NEVER HAVE TO REPEAT THEMSELVES.
 Akinator - the knowledge-layer operating system for AI-maintained codebases.
 **One skill, one command, on every platform**: `/akinator:everything` on Claude
 Code, `$akinator` on Codex, `/akinator` on Cursor - and normally none at all,
-because it is always on. Installed into a repository, it makes it structurally
-impossible to change code without growing the knowledge around it.
+because the contract is always presented where supported. It requires knowledge
+changes alongside code; checks detect recorded-path omissions, not compliance or truth.
 
 **This repo is maintained under its own discipline.** Every change here carries
 its own docs, skills, rules, context and memory delta.
 
-Current version: `2.2.0`. A shipped change bumps it in every manifest (`akinator_version.py`).
+Current version: `2.2.1`. A shipped change bumps it in every manifest (`akinator_version.py`).
 
 ## Constraints that must not break
 
@@ -94,36 +94,30 @@ _nothing recorded yet_
 
 ## Requirements - current, changed and missing
 
-- **Listing refreshed for the living-wiki release (missing)** - The plugin-directory listing mentions the living wiki, the 15-question budget and akinator-decide/akinator-wiki. **Source:** owner, 2026-09-18/19 sessions
-  `.ai/ledger/requirement/listing-refreshed-for-the-living-wiki-release.md`
-- **Live verification of Codex and Cursor routes (missing)** - Codex and Cursor install/run routes are confirmed live, not only from docs and source. **Source:** owner, 2026-09-18/19 sessions
+- **Live verification of Codex and Cursor routes (missing)** - Codex and Cursor install/run routes are confirmed live, not only from docs and source. **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/live-verification-of-codex-and-cursor-routes.md`
-- **Quantified AI-cost-reduction figure (missing)** - A measured dollar or token figure backs the AI-cost-reduction claim (capped brief, generated facts). **Source:** owner, 2026-09-18/19 sessions
+- **Quantified AI-cost-reduction figure (missing)** - A measured dollar or token figure backs the AI-cost-reduction claim (capped brief, generated facts). **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/quantified-ai-cost-reduction-figure.md`
-- **Stated revenue or pricing model (missing)** - A revenue or pricing model beyond free/MIT is stated. **Source:** owner, 2026-09-18/19 sessions
+- **Stated revenue or pricing model (missing)** - A revenue or pricing model beyond free/MIT is stated. **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/stated-revenue-or-pricing-model.md`
-- **A 25-category wiki with generated platform, history and operations pages (current)** - The wiki covers 25 categories including roadmap, history, data, services, observability, standards, security, integrations and risks **Acceptance:** akinator_wiki.py check passes and each new category has a home **Source:** owner request 2026-10-03
+- **A 25-category wiki with generated platform, history and operations pages (current)** - The wiki covers 25 categories including roadmap, history, data, services, observability, standards, security, integrations and risks **Specification State:** unknown **Implementation State:** unknown **Acceptance:** akinator_wiki.py check passes and each new category has a home **Source:** owner request 2026-10-03
   `.ai/ledger/requirement/a-25-category-wiki-with-generated-platform-history-and-opera.md`
-- **Always followed on every prompt, loud and firm (current)** - Akinator must always be followed automatically, even when never called with a slash: the contract is loud, repeated on every prompt, and a test fails if the marker disappears **Source:** owner, 2026-10-03
+- **Always followed on every prompt, loud and firm (current)** - Akinator must always be followed automatically, even when never called with a slash: the contract is loud, repeated on every prompt, and a test fails if the marker disappears **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-10-03
   `.ai/ledger/requirement/always-followed-on-every-prompt.md`
-- **Always on, no command normally typed (current)** - Akinator is always on; normal prompts require no command. **Source:** owner, 2026-09-18/19 sessions
+- **Always on, no command normally typed (current)** - Akinator is always on; normal prompts require no command. **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/always-on-no-command-normally-typed.md`
-- **Context gained from a ranked pack within a token budget (current)** - The AI gains context fast and cheap by reading a ranked pack of knowledge files within a token budget, not the tree **Acceptance:** akinator_context.py pack returns a ranked list under the budget with no subprocess, from an incremental cache **Source:** owner request 2026-10-03
+- **Context gained from a ranked pack within a token budget (current)** - The AI gains context fast and cheap by reading a ranked pack of knowledge files within a token budget, not the tree **Specification State:** unknown **Implementation State:** unknown **Acceptance:** akinator_context.py pack returns a ranked list under the budget with no subprocess, from an incremental cache **Source:** owner request 2026-10-03
   `.ai/ledger/requirement/context-gained-from-a-ranked-pack-within-a-token-budget.md`
-- **Every changed path is traced to its knowledge (current)** - Every changed path is traced to a change record or ledger record in the same diff, or to an explicit knowledge delta: none line with a reason **Acceptance:** akinator_trace.py check exits 1 on an unaccounted path; CI runs it **Source:** owner request 2026-10-03
+- **Every changed path is traced to its knowledge (current)** - Every changed path is traced to a change record or ledger record in the same diff, or to an explicit knowledge delta: none line with a reason **Specification State:** unknown **Implementation State:** unknown **Acceptance:** akinator_trace.py check exits 1 on an unaccounted path; CI runs it **Source:** owner request 2026-10-03
   `.ai/ledger/requirement/every-changed-path-is-traced-to-its-knowledge.md`
-- **Every prompt documented everywhere it lands (current)** - Every prompt and every change is documented, product to project, so any AI reading the repository knows it. **Source:** owner, 2026-09-18/19 sessions
+- **Every prompt documented everywhere it lands (current)** - Every prompt and every change is documented, product to project, so any AI reading the repository knows it. **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/every-prompt-documented-everywhere-it-lands.md`
-- **Every shipped change bumps the version (current)** - The version is bumped on every shipped change, in every manifest, with a changelog heading; the tool suggests the level and CI checks it **Source:** owner, 2026-10-03
+- **Every shipped change bumps the version (current)** - The version is bumped on every shipped change, in every manifest, with a changelog heading; the tool suggests the level and CI checks it **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-10-03
   `.ai/ledger/requirement/every-shipped-change-bumps-the-version.md`
-- **Gaps become recorded answers through an interview (current)** - Every wiki gap is asked in a grouped battery with recommended defaults and an answer replaces the marker and is recorded in the ledger **Acceptance:** akinator_wiki.py interview and answer **Source:** owner request 2026-10-03
+- **Gaps become recorded answers through an interview (current)** - Every wiki gap is asked in a grouped battery with recommended defaults and an answer replaces the marker and is recorded in the ledger **Specification State:** unknown **Implementation State:** unknown **Acceptance:** akinator_wiki.py interview and answer **Source:** owner request 2026-10-03
   `.ai/ledger/requirement/gaps-become-recorded-answers-through-an-interview.md`
-- **Generated facts, curated why, honest gaps (current)** - Facts are generated and cannot rot; why is curated and preserved; unknowns are marked honestly rather than filled with filler. **Source:** owner, 2026-09-18/19 sessions
+- **Generated facts, curated why, honest gaps (current)** - Facts are generated and cannot rot; why is curated and preserved; unknowns are marked honestly rather than filled with filler. **Specification State:** unknown **Implementation State:** unknown **Source:** owner, 2026-09-18/19 sessions
   `.ai/ledger/requirement/generated-facts-curated-why-honest-gaps.md`
-- **Many questions with recommended defaults (current)** - Many questions per prompt, grouped and ranked in one message, each with a recommended default. **Source:** owner, 2026-09-18/19 sessions
-  `.ai/ledger/requirement/many-questions-with-recommended-defaults.md`
-- **One-line install with no marketplace (current)** - Install in one line, with no marketplace required. **Source:** owner, 2026-09-18/19 sessions
-  `.ai/ledger/requirement/one-line-install-with-no-marketplace.md`
 
 ## Business and product drift
 
@@ -172,6 +166,9 @@ _nothing recorded yet_
 
 _Did not fit the budget. Read on demand - the corpus is complete even when the brief is not._
 
+- Listing refreshed for the living-wiki release (current) - `.ai/ledger/requirement/listing-refreshed-for-the-living-wiki-release.md`
+- Many questions with recommended defaults (current) - `.ai/ledger/requirement/many-questions-with-recommended-defaults.md`
+- One-line install with no marketplace (current) - `.ai/ledger/requirement/one-line-install-with-no-marketplace.md`
 - One skill, one command on every platform (current) - `.ai/ledger/requirement/one-skill-one-command-on-every-platform.md`
 - Repetition prompts a skill or rule decision (current) - `.ai/ledger/requirement/repetition-prompts-a-skill-or-rule-decision.md`
 - Same tools on Claude Code, Codex and Cursor with one skill and one command (current) - `.ai/ledger/requirement/same-tools-on-claude-code-codex-and-cursor-with-one-skill-an.md`
