@@ -21,8 +21,8 @@ game or company is claimed or implied.
 ```
 Ask everything. Document everything. Skillify everything. Rule everything.
 
-Akinator makes it structurally impossible to change code without growing the
-knowledge around it. Every codebase touch runs a twelve-station loop, and the
+Akinator requires a knowledge delta alongside code changes and provides checks
+for recorded paths. Agent compliance and semantic truth are not guaranteed. The twelve-station loop and the
 knowledge delta - which docs, skills, rules, context maps and memory entries a
 batch will produce - is declared by path at plan time, before any code exists.
 That turns skipped documentation from an absence nobody notices into a visible
@@ -40,6 +40,7 @@ What you get:
   and rule creation, context extractors, memory, ADRs, index and router sync. Plus business, product and
   operational mapping, so pricing rules, feature intent and restart-vs-rebuild
   procedures live in the repo instead of in someone's head.
+- The akinator-decide and akinator-wiki stations support decisions and documentation.
 - A living wiki, at `docs/wiki/index.md` - one canonical home per kind of
   corporate knowledge (product, business, market, requirements, drift,
   architecture, libraries, stack, infra, testing/UAT, UX, project, decisions),
@@ -64,8 +65,7 @@ What you get:
   touched. Never per edit, never per commit.
 - Adopt, never impose - it detects your repo's existing conventions and extends
   them rather than creating a competing structure beside them.
-- Ships for Claude Code, Codex and Cursor from one source, so they cannot
-  diverge. One-line install: the root installer (install.sh / install.ps1)
+- Ships for Claude Code, Codex and Cursor from one source, with drift checks to detect divergence. One-line install: the root installer (install.sh / install.ps1)
   detects every platform on the machine and sets each one up.
 
 Knowledge enforcement never touches your git hooks. Hooks gate code and stay

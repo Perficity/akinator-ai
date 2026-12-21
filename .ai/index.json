@@ -39,18 +39,6 @@
     },
     {
       "in_brief": true,
-      "path": ".ai/ledger/requirement/listing-refreshed-for-the-living-wiki-release.md",
-      "score": 0.81,
-      "section": "requirements",
-      "tags": [
-        "requirement",
-        "missing"
-      ],
-      "title": "Listing refreshed for the living-wiki release (missing)",
-      "tokens": 74
-    },
-    {
-      "in_brief": true,
       "path": ".ai/ledger/requirement/live-verification-of-codex-and-cursor-routes.md",
       "score": 0.81,
       "section": "requirements",
@@ -59,7 +47,7 @@
         "missing"
       ],
       "title": "Live verification of Codex and Cursor routes (missing)",
-      "tokens": 67
+      "tokens": 84
     },
     {
       "in_brief": true,
@@ -71,7 +59,7 @@
         "missing"
       ],
       "title": "Quantified AI-cost-reduction figure (missing)",
-      "tokens": 66
+      "tokens": 83
     },
     {
       "in_brief": true,
@@ -83,7 +71,7 @@
         "missing"
       ],
       "title": "Stated revenue or pricing model (missing)",
-      "tokens": 52
+      "tokens": 69
     },
     {
       "in_brief": true,
@@ -445,7 +433,7 @@
         "current"
       ],
       "title": "A 25-category wiki with generated platform, history and operations pages (current)",
-      "tokens": 108
+      "tokens": 125
     },
     {
       "in_brief": true,
@@ -457,7 +445,7 @@
         "current"
       ],
       "title": "Always followed on every prompt, loud and firm (current)",
-      "tokens": 83
+      "tokens": 100
     },
     {
       "in_brief": true,
@@ -469,7 +457,7 @@
         "current"
       ],
       "title": "Always on, no command normally typed (current)",
-      "tokens": 56
+      "tokens": 72
     },
     {
       "in_brief": true,
@@ -481,7 +469,7 @@
         "current"
       ],
       "title": "Context gained from a ranked pack within a token budget (current)",
-      "tokens": 110
+      "tokens": 127
     },
     {
       "in_brief": true,
@@ -493,7 +481,7 @@
         "current"
       ],
       "title": "Every changed path is traced to its knowledge (current)",
-      "tokens": 101
+      "tokens": 118
     },
     {
       "in_brief": true,
@@ -505,7 +493,7 @@
         "current"
       ],
       "title": "Every prompt documented everywhere it lands (current)",
-      "tokens": 72
+      "tokens": 89
     },
     {
       "in_brief": true,
@@ -517,7 +505,7 @@
         "current"
       ],
       "title": "Every shipped change bumps the version (current)",
-      "tokens": 74
+      "tokens": 90
     },
     {
       "in_brief": true,
@@ -529,7 +517,7 @@
         "current"
       ],
       "title": "Gaps become recorded answers through an interview (current)",
-      "tokens": 94
+      "tokens": 111
     },
     {
       "in_brief": true,
@@ -541,10 +529,22 @@
         "current"
       ],
       "title": "Generated facts, curated why, honest gaps (current)",
-      "tokens": 75
+      "tokens": 92
     },
     {
-      "in_brief": true,
+      "in_brief": false,
+      "path": ".ai/ledger/requirement/listing-refreshed-for-the-living-wiki-release.md",
+      "score": 0.512,
+      "section": "requirements",
+      "tags": [
+        "requirement",
+        "current"
+      ],
+      "title": "Listing refreshed for the living-wiki release (current)",
+      "tokens": 127
+    },
+    {
+      "in_brief": false,
       "path": ".ai/ledger/requirement/many-questions-with-recommended-defaults.md",
       "score": 0.512,
       "section": "requirements",
@@ -553,10 +553,10 @@
         "current"
       ],
       "title": "Many questions with recommended defaults (current)",
-      "tokens": 67
+      "tokens": 84
     },
     {
-      "in_brief": true,
+      "in_brief": false,
       "path": ".ai/ledger/requirement/one-line-install-with-no-marketplace.md",
       "score": 0.512,
       "section": "requirements",
@@ -565,7 +565,7 @@
         "current"
       ],
       "title": "One-line install with no marketplace (current)",
-      "tokens": 54
+      "tokens": 71
     },
     {
       "in_brief": false,
@@ -577,7 +577,7 @@
         "current"
       ],
       "title": "One skill, one command on every platform (current)",
-      "tokens": 77
+      "tokens": 94
     },
     {
       "in_brief": false,
@@ -589,7 +589,7 @@
         "current"
       ],
       "title": "Repetition prompts a skill or rule decision (current)",
-      "tokens": 86
+      "tokens": 103
     },
     {
       "in_brief": false,
@@ -601,7 +601,7 @@
         "current"
       ],
       "title": "Same tools on Claude Code, Codex and Cursor with one skill and one command (current)",
-      "tokens": 98
+      "tokens": 115
     },
     {
       "in_brief": false,
@@ -613,7 +613,7 @@
         "current"
       ],
       "title": "Sensitive data is known and never exposed (current)",
-      "tokens": 96
+      "tokens": 113
     },
     {
       "in_brief": false,
@@ -625,7 +625,7 @@
         "current"
       ],
       "title": "Tools travel with the skill (current)",
-      "tokens": 66
+      "tokens": 82
     },
     {
       "in_brief": true,
@@ -759,5 +759,5 @@
     }
   ],
   "tier": "standard",
-  "used": 5541
+  "used": 5646
 }

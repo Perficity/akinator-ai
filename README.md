@@ -4,7 +4,7 @@
 
 **One skill. One command. Always on. Your repo becomes its own wiki.**
 
-Akinator makes Claude Code, Codex and Cursor read a repository's intent before
+Akinator instructs Claude Code, Codex and Cursor to read a repository's intent before
 changing it, and grow its knowledge in the same change as the code: product,
 business, requirements, drift, architecture, libraries, decisions, history,
 rules, skills, memory. Code says **how**. Akinator keeps **what, why, who, when,
@@ -173,3 +173,8 @@ generated wiki pages are generated; regenerate, never hand-edit (commands in
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+The knowledge layer distinguishes requirement specification from implementation.
+Structural coverage and trace checks account for artefacts, not semantic truth
+or agent compliance. See the [ledger contract](docs/ledger.md) and
+[remediation record](docs/changes/2026-12-21-knowledge-integrity.md).

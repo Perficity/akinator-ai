@@ -24,6 +24,8 @@ agent would otherwise rediscover.
 | 2026-10-03 | [Gain context from a ranked pack, never from the tree](2026-10-03-read-the-pack-not-the-tree.md) | preference |
 | 2026-10-03 | [The agent skips a polite contract; a loud, repeated one it follows](2026-10-03-the-agent-skips-what-is-not-shouted.md) | surprise |
 
+| 2026-12-21 | [Structural coverage is not semantic truth](2026-12-21-structural-coverage-is-not-semantic-truth.md) | surprise |
+
 ## Pruning
 
 Pruning happens at station 10, not as a separate cleanup that never gets

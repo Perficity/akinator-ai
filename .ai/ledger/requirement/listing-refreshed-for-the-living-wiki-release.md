@@ -12,7 +12,24 @@ The plugin-directory listing mentions the living wiki, the 15-question budget an
 
 ## Status
 
-missing
+current
+
+## Specification State
+
+accepted
+
+## Implementation State
+
+implemented
+
+## Acceptance
+
+Repository listing copy names the living wiki, question budget and both stations.
+Actual directory publication remains unverified.
+
+## History
+
+Before the 2026-12-21 remediation, the legacy status was missing.
 
 ## Source
 

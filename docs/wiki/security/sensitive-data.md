@@ -45,12 +45,12 @@ Regenerate with: `python <skill>/scripts/akinator_sensitive.py register --write`
 
 ## Who rotates each secret and how
 
-Who rotates each secret and how: _Unknown - ask the owner and record the answer._
+_Unknown - ask the owner and record the answer._
 
 ## Where secrets live in production
 
-Where secrets live in production: _Unknown - ask the owner and record the answer._
+_Unknown - ask the owner and record the answer._
 
 ## Who to tell after an exposure
 
-Who to tell after an exposure: _Unknown - ask the owner and record the answer._
+_Unknown - ask the owner and record the answer._

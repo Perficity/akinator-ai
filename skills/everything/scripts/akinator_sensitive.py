@@ -394,7 +394,7 @@ def render_new_page(block: str) -> str:
     parts = ["# Sensitive data", "", block, ""]
     for section in ("Who rotates each secret and how", "Where secrets live in production",
                     "Who to tell after an exposure"):
-        parts += [f"## {section}", "", f"{section}: {GAP}", ""]
+        parts += [f"## {section}", "", GAP, ""]
     return "\n".join(parts)
 
 

@@ -160,3 +160,14 @@ def test_record_scaffolds_and_never_overwrites(repo: Path, capsys) -> None:
     assert _check(repo) == 0
     assert trace.main(argv) == 2
     assert rec.read_text(encoding="utf-8") == text
+
+
+def test_full_range_catches_earlier_untraced_commit(repo):
+    _write(repo, "src/early.py")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "untraced earlier change")
+    _write(repo, "README.md", "# docs only\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "last docs only")
+    assert _check(repo, "--base", "HEAD~1") == 0
+    assert _check(repo, "--base", "HEAD~2") == 1

@@ -1,48 +1,37 @@
 # Requirements
 
-What this answers: the requirements register - current, changed, missing.
+What this answers: requirements, historical attention labels and independent specification/delivery states.
 
-Part of the [project wiki](../index.md). One canonical home per fact -
-link to it, never copy it. Current truth, history and future intent are
-kept apart and labelled.
+Part of the [project wiki](../index.md). One canonical home per fact.
 
-## What are the current requirements, which changed recently, and which are known to be missing?
+The [ledger contract](../../ledger.md) defines the state vocabulary. Canonical records
+are in the ledger; the index below links every record without duplicating its mutable
+status. A missing explicit specification or implementation state means unknown.
 
-Register of the owner's stated requirements, each also recorded as a
-`requirement` ledger record (`python skills/everything/scripts/akinator_ledger.py
-list --type requirement`). Status values follow the ledger's fixed vocabulary:
-`current`, `changed`, `missing`, `dropped`.
+## Requirement records
 
-| Statement | Status | Source |
-|---|---|---|
-| Exactly one skill and one command surface on every platform - `/akinator:everything` (Claude Code), `$akinator` (Codex), `/akinator` (Cursor) | current | ADR 0009; `README.md` |
-| Akinator is always on - no command normally needs to be typed | current | ADR 0008; `docs/adr/0009-one-skill-one-command-one-installer.md`; `README.md` |
-| Install in one line, with no marketplace required | current | `README.md`, "One line (recommended)"; ADR 0009 Decision 4 |
-| Every prompt is documented everywhere it lands - the repository is its own wiki | current | ADR 0010; `docs/wiki/` |
-| Many questions per prompt, grouped and ranked, each with a recommended default | current | ADR 0010; `docs/scoping.md` |
-| Facts are generated, why is curated, gaps are honest and marked | current | ADR 0010; `skills/everything/scripts/extract_libraries.py`, `akinator_wiki.py` |
-| The host-repo tools travel with the skill (no path assumes this checkout) | current | ADR 0009 Decision 3; `rules/12-artifacts-that-travel-name-nothing-local.md` |
-| Knowledge checks never go into git hooks | current | `rules/05-no-git-hook-complication.md` |
-| Gate once, scoped, at the end of a batch - never per edit or per commit | current | `rules/06-gate-once-scoped-at-the-end.md` |
-| Every router renders from one contract; none is hand-edited | current | `rules/09-routers-are-rendered-from-one-contract.md` |
-| Live verification that the Codex and Cursor routes actually work as installed | missing | `CHANGELOG.md` 1.2.0, "Not verified here": the Codex plugin route "comes from Codex docs and source"; Codex and Cursor are not installed on the maintaining machine per ADR 0009's own verification table |
-| A refreshed plugin-directory listing that mentions the 2.0 living-wiki work | missing | `docs/listing.md` "Review when": last verified 2026-09-18 against 1.2.0, before ADR 0010 shipped |
-| A quantified figure for the AI-cost-reduction claim (tokens or dollars saved) | missing | `docs/business-case.md` states the mechanism (capped brief, generated facts) but records no measured figure |
-| A stated revenue or pricing model beyond "free, MIT" | missing | `docs/wiki/business/README.md`; no paid tier is named anywhere in the repository |
+- [A 25-category wiki with generated platform, history and operations pages](../../../.ai/ledger/requirement/a-25-category-wiki-with-generated-platform-history-and-opera.md)
+- [Always followed on every prompt, loud and firm](../../../.ai/ledger/requirement/always-followed-on-every-prompt.md)
+- [Always on, no command normally typed](../../../.ai/ledger/requirement/always-on-no-command-normally-typed.md)
+- [Context gained from a ranked pack within a token budget](../../../.ai/ledger/requirement/context-gained-from-a-ranked-pack-within-a-token-budget.md)
+- [Every changed path is traced to its knowledge](../../../.ai/ledger/requirement/every-changed-path-is-traced-to-its-knowledge.md)
+- [Every prompt documented everywhere it lands](../../../.ai/ledger/requirement/every-prompt-documented-everywhere-it-lands.md)
+- [Every shipped change bumps the version](../../../.ai/ledger/requirement/every-shipped-change-bumps-the-version.md)
+- [Gaps become recorded answers through an interview](../../../.ai/ledger/requirement/gaps-become-recorded-answers-through-an-interview.md)
+- [Generated facts, curated why, honest gaps](../../../.ai/ledger/requirement/generated-facts-curated-why-honest-gaps.md)
+- [Listing refreshed for the living-wiki release](../../../.ai/ledger/requirement/listing-refreshed-for-the-living-wiki-release.md)
+- [Live verification of Codex and Cursor routes](../../../.ai/ledger/requirement/live-verification-of-codex-and-cursor-routes.md)
+- [Many questions with recommended defaults](../../../.ai/ledger/requirement/many-questions-with-recommended-defaults.md)
+- [One-line install with no marketplace](../../../.ai/ledger/requirement/one-line-install-with-no-marketplace.md)
+- [One skill, one command on every platform](../../../.ai/ledger/requirement/one-skill-one-command-on-every-platform.md)
+- [Quantified AI-cost-reduction figure](../../../.ai/ledger/requirement/quantified-ai-cost-reduction-figure.md)
+- [Repetition prompts a skill or rule decision](../../../.ai/ledger/requirement/repetition-prompts-a-skill-or-rule-decision.md)
+- [Same tools on Claude Code, Codex and Cursor with one skill and one command](../../../.ai/ledger/requirement/same-tools-on-claude-code-codex-and-cursor-with-one-skill-an.md)
+- [Sensitive data is known and never exposed](../../../.ai/ledger/requirement/sensitive-data-is-known-and-never-exposed.md)
+- [Stated revenue or pricing model](../../../.ai/ledger/requirement/stated-revenue-or-pricing-model.md)
+- [Tools travel with the skill](../../../.ai/ledger/requirement/tools-travel-with-the-skill.md)
 
-Source for every `current` row above: owner, 2026-09-18/19 sessions (ADR 0009
-and ADR 0010 dates), plus the repository files cited. Source for `missing` rows:
-the maintainers' own gap notes in `CHANGELOG.md` and the ADR "Review when"
-sections cited per row.
+## Other enduring constraints
 
-## What changed recently
-
-- The question budget rose from five to fifteen per prompt
-  (`docs/scoping.md`, "The interrupt budget"; ADR 0010 supersedes the five-
-  question cap it names in "Supersedes, in part").
-- The stack map's earlier "no document per library" stance was reversed to a
-  page per library, generated (ADR 0010 Context and Decision; supersedes the
-  stance in `skills/everything/scripts/extract_stack.py`).
-- The command surface moved from six planned commands (ADR 0005) to one
-  command via twenty station skills (ADR 0008) to one skill whose stations are
-  references (ADR 0009) - see `docs/wiki/drift/README.md` for the full chain.
+The numbered [rules](../../../rules/README.md) remain canonical for gate economy,
+router generation and the prohibition on knowledge checks in git hooks.
