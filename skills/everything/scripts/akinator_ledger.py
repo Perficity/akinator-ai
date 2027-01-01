@@ -74,11 +74,16 @@ REQUIRED: dict[str, tuple[str, ...]] = {
 }
 
 # The only statuses a requirement may carry, in the order a session must read
-# them: what is missing blocks work, what changed invalidates work already done,
-# what is current is the contract, and what was dropped must not be rebuilt. A
+# them: a gap or revision calls for attention; current is the recorded contract,
+# dropped must not be rebuilt. Status is not implementation evidence. A
 # free-text status would let "done-ish" in, and a status nobody can sort on is
 # a status nobody reads - so anything else makes the record malformed.
 REQUIREMENT_STATUSES = ("missing", "changed", "current", "dropped")
+# Legacy status is a prioritisation label, not evidence of delivery.
+REQUIREMENT_STATES = {
+    "specification_state": ("unknown", "unspecified", "proposed", "accepted", "revised", "retired"),
+    "implementation_state": ("unknown", "not_implemented", "partial", "implemented", "out_of_alignment"),
+}
 
 # Examples, not a closed set: drift is wherever a fact moved, and a closed list
 # would push real drift into the wrong bucket rather than keep it out.
@@ -99,6 +104,9 @@ def status_problem(record: "Record") -> str | None:
             f"invalid status '{status}' - expected one of: "
             f"{' | '.join(REQUIREMENT_STATUSES)}"
         )
+    for key, allowed in REQUIREMENT_STATES.items():
+        if key in record.fields and record.fields[key].strip() not in allowed:
+            return f"invalid {key} - expected one of: {' | '.join(allowed)}"
     return None
 
 

@@ -7,10 +7,13 @@ Names only - a value is never recorded here, even when an example file holds one
 
 | Variable | Declared in | Used in | Has default? | Looks secret? |
 |---|---|---|---|---|
+| `EVENT_NAME` | `.github/workflows/ci.yml` | not referenced in code | unknown | no |
 | `MANY` | not declared | `tests/test_operations.py` | unknown | no |
 | `PASSWORD` | not declared | `tests/test_sensitive.py` | no | yes |
 | `PLANTED_API_KEY` | not declared | `tests/test_operations.py` | no | yes |
 | `PLANTED_MODE` | not declared | `tests/test_operations.py` | yes | no |
+| `PR_BASE` | `.github/workflows/ci.yml` | not referenced in code | unknown | no |
+| `PUSH_BEFORE` | `.github/workflows/ci.yml` | not referenced in code | unknown | no |
 
 Regenerate with: `python <skill>/scripts/extract_operations.py --write`
 <!-- akinator:generated:end -->

@@ -52,7 +52,7 @@ Option C. No new skill, no command file; both hooks are display-only.
 ## Consequences
 
 **Good.** The contract is restated where the agent decides, every prompt. A
-fix cannot ship under an old number. The slash menu still lists only
+configured CI rejects a shipped-path change without a version bump over its checked range. The slash menu still lists only
 `akinator:everything` (verified live with `claude --plugin-dir` and
 stream-json: `hook_response` events for both hooks).
 

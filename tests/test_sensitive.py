@@ -167,7 +167,9 @@ def test_register_creates_page_with_gap_markers_then_check_passes(tmp_path):
     assert run(root, "register", "--check") == 1  # missing
     assert run(root, "register", "--write") == 0
     page = (root / PAGE).read_text(encoding="utf-8")
-    assert f"Who rotates each secret and how: {sens.GAP}" in page
+    assert page.splitlines().count(sens.GAP) == 3
+    import akinator_wiki as wiki
+    assert len(wiki.page_gaps(root, PAGE, "security")) == 3
     assert run(root, "register", "--check") == 0
 
 
@@ -186,8 +188,8 @@ def test_register_preserves_curated_text_and_crlf_byte_for_byte(tmp_path):
     run(root, "register", "--write")
     page = root / PAGE
     text = page.read_bytes().decode("utf-8").replace("\r\n", "\n")
-    curated = text.replace(f"Who rotates each secret and how: {sens.GAP}",
-                           "Who rotates each secret and how: Dana, quarterly.")
+    curated = text.replace(f"## Who rotates each secret and how\n\n{sens.GAP}",
+                           "## Who rotates each secret and how\n\nDana, quarterly.")
     page.write_bytes(curated.replace("\n", "\r\n").encode("utf-8"))
     (root / ".env.example").write_text("API_TOKEN=\nB_SECRET=\n", encoding="utf-8")
     git(root, "add", "-A")

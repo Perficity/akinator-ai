@@ -72,3 +72,10 @@ end-to-end including the `--strict` coverage gate and the rotten-fixture
 canary, and - before a release - the behavioral eval suites are re-run and
 graded `pass` (or any `partial`/`fail` has a named `missing` item tracked as
 the next improvement).
+
+## Remediation verification
+
+The repository CI now uses the complete PR or push base for trace and version
+checks. Scope is the net diff; this is not proof that every intermediate commit
+was compliant, nor a branch-protection guarantee. Live Codex/Cursor verification
+and dated behavioural evaluations remain open.

@@ -39,18 +39,18 @@ parallel one.
 | Standards | languages, code standards, lint, hooks, imports, QA gates | [docs/wiki/standards/](standards/) | 1 | 1 |
 | Infra | environments, deploy, install, runbooks | [docs/wiki/infra/](infra/) | 5 | 4 |
 | Observability | logs, metrics, traces, alerts | [docs/wiki/observability/](observability/) | 1 | 0 |
-| Security | secret handling, auth, threat model | [docs/wiki/security/](security/) | 2 | 1 |
+| Security | secret handling, auth, threat model | [docs/wiki/security/](security/) | 2 | 4 |
 | Testing | test strategy, coverage, user acceptance (UAT) | [docs/wiki/testing/](testing/) | 1 | 0 |
 | UX | design system, UX decisions, accessibility | [docs/wiki/ux/](ux/) | 1 | 0 |
 | Project | milestones, status, delivery | [docs/wiki/project/](project/) | 1 | 1 |
 | Risks | open risks, owner, mitigation | [docs/wiki/risks/](risks/) | 1 | 1 |
-| Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](../adr/) (adopted) | 13 | 0 |
-| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](../changes/) (adopted); also [CHANGELOG.md](../../CHANGELOG.md) | 6 | 0 |
+| Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](../adr/) (adopted) | 14 | 0 |
+| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](../changes/) (adopted); also [CHANGELOG.md](../../CHANGELOG.md) | 7 | 0 |
 | History | every version and revision, what shipped when | [docs/wiki/history/](history/) | 1 | 0 |
 | Glossary | terms - the domain words a newcomer meets, and what each means here | [docs/wiki/glossary.md](glossary.md) | 1 | 0 |
 | Onboarding | how a newcomer, or a fresh agent, gets productive | [docs/wiki/onboarding.md](onboarding.md) | 1 | 0 |
 
-**Open gaps: 16.** A category with no home, or with a home
+**Open gaps: 19.** A category with no home, or with a home
 that holds no page, counts as one gap; so does every line that is
 exactly the gap marker. List them as questions for the owner with
 `python <skill>/scripts/akinator_wiki.py gaps`.

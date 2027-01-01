@@ -264,3 +264,14 @@ def test_history_page_lists_the_marketplace_version_too(repo: Path) -> None:
     found = dict(extract_history.versions(repo))
     assert found[".claude-plugin/marketplace.json"] == "1.0.0"
     assert found[".claude-plugin/plugin.json"] == "1.0.0"
+
+
+def test_full_range_catches_earlier_unbumped_shipped_change(repo):
+    _write(repo, "skills/demo/scripts/tool.py", "print(2)\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "unbumped shipped change")
+    _write(repo, "README.md", "# docs only\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-qm", "last docs only")
+    assert _run(repo, "check", "--base", "HEAD~1") == 0
+    assert _run(repo, "check", "--base", "HEAD~2") == 1

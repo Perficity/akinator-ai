@@ -425,3 +425,14 @@ def test_cli_refuses_a_drift_missing_its_why(tmp_path: Path, capsys) -> None:
     ])
     assert code == 1
     assert "missing: why" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("field,value", [("specification_state", "shipped"), ("implementation_state", "accepted")])
+def test_requirement_rejects_conflated_state(ledger, field, value):
+    ledger.write(_requirement("current", **{field: value}))
+    assert any("invalid " + field in problem for problem in ledger.verify())
+
+
+def test_requirement_independent_states(ledger,):
+    ledger.write(_requirement("missing", specification_state="accepted", implementation_state="not_implemented"))
+    assert not ledger.verify()

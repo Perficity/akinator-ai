@@ -35,6 +35,8 @@ and on what grounds, is knowledge.
 | [0011](0011-cheap-deterministic-tools-over-prose-or-indexing.md) | Cheap deterministic tools with an enforced trace and guard - not prose discipline, not a heavy index | accepted | keyword ranking measurably misses needed pages, or scan false positives force broad allow lists |
 | [0012](0012-always-followed-and-version-discipline.md) | Always followed by volume and repetition (loud contract, per-prompt hook) and version discipline in one tool - not a new skill or command | accepted | agents follow a calm contract reliably, or the loud register draws complaints from adopting companies |
 
+| [0013](0013-independent-requirement-states.md) | Independent specification and implementation states | accepted on remediation branch | evidence-based migration or prioritisation need |
+
 ## Adding one
 
 Use `skills/everything/references/akinator-adr.md` - or just ask; Akinator is always on, and

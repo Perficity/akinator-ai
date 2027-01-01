@@ -27,7 +27,7 @@ is not optional.
 | `question` | something asked and answered | asked, answer, answered by | any | The answer exists only in a conversation that is about to be discarded |
 | `decision` | a choice between real alternatives | what, alternatives, why | any | Rejected options never appear in a diff |
 | `surprise` | non-obvious behavior | behavior, misleading symptom, why | any | The thing that cost three hours and looks obvious afterwards |
-| `requirement` | what the product must do, and where that stands | statement, status, source | priority, acceptance, owner | Code shows what was built, never what was asked for, what changed, or what is still missing |
+| `requirement` | what the product must do, and where that stands | statement, status, source | priority, acceptance, owner, specification_state, implementation_state | Code shows what was built, never what was asked for, what changed, or what is still missing |
 | `drift` | a business, product or scope fact that moved | area, before, after, why | impact, decided_by | A diff shows the new fact and hides the old one; the reason it moved lives only in a meeting |
 
 A record missing a required field is **malformed**, because the missing field is
@@ -42,14 +42,27 @@ drift worth recording.
 
 | Status | Means | Brief order |
 |---|---|---|
-| `missing` | needed, not built - blocks work | first |
-| `changed` | built against an older version - invalidates work already done | second |
+| `missing` | historical attention label: a recorded gap; does not distinguish absent specification from absent delivery | first |
+| `changed` | historical attention label: a revision requires review; does not establish delivery alignment | second |
 | `current` | the contract as it stands | third |
 | `dropped` | deliberately abandoned - listed so it is not rebuilt | last |
 
 Anything else - `done`, `in-progress`, `Current` - makes the record **malformed**,
 and `add` refuses it before anything is written. A free-text status lets
 "done-ish" in, and a status nobody can sort on is a status nobody reads.
+
+### Requirement specification and delivery are independent
+
+For a new or reviewed record, explicitly populate two independent fields:
+
+- `specification_state`: unknown, unspecified, proposed, accepted, revised, retired.
+- `implementation_state`: unknown, not_implemented, partial, implemented, out_of_alignment.
+
+Existing status values remain compatible and retain their historical reading order. A missing
+field means unknown, not a value inferred from status. Do not retrospectively classify
+ambiguous records without evidence; use the source and acceptance evidence for each
+decision. The validator rejects invalid explicit values. The brief shows both states.
+Implementation does not imply accepted UAT; record that evidence separately.
 
 ### Drift areas are examples, not a closed set
 

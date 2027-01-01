@@ -40,6 +40,8 @@ Every non-obvious choice, with its rejected alternatives and their costs.
 | [0010](adr/0010-every-prompt-documented-living-wiki.md) | Every prompt documented - the repository is its own wiki; generated facts, curated why, honest gaps, many questions with defaults |
 | [0011](adr/0011-cheap-deterministic-tools-over-prose-or-indexing.md) | Cheap deterministic tools with an enforced trace and guard - not prose discipline, not a heavy index |
 
+| [0013](adr/0013-independent-requirement-states.md) | Separate specification and implementation without rewriting historical labels |
+
 See [the ADR index](adr/README.md) for the full list and the conventions.
 
 ## Related
@@ -65,3 +67,5 @@ Meaningful changes are indexed here so their provenance remains reachable instea
 - [2026-09-19 - Every prompt documented: the living wiki](changes/2026-09-19-living-wiki.md) - records ADR 0010: the wiki home, the library pages, requirements and drift records, and the fifteen-question budget.
 - [2026-10-03 - 2.1.0: traced changes, fast context, sensitive data](changes/2026-10-03-trace-fast-context-sensitive.md) - records the context, trace and sensitive tools, rules 14 and 15, the 25-category wiki and ADR 0011.
 - [2026-10-03 - 2.2.0: always followed, version discipline](changes/2026-10-03-always-followed-version-discipline.md) - records the loud contract, the per-prompt hook, `akinator_version.py`, rule 16 and ADR 0012.
+
+- [2026-12-21 - Knowledge integrity remediation](changes/2026-12-21-knowledge-integrity.md) - audit findings, patch and remaining validation.

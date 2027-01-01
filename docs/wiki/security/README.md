@@ -51,3 +51,8 @@ kept apart and labelled.
   `docs/`, `.ai/` and the paths the owner names.
 
 _Unknown - ask the owner and record the answer._
+
+The scan is pattern-based and excludes certain large, binary, lock and minified
+files. A clean scan means no detected matches in scope, not absence of secrets.
+The sensitive-data register holds the unresolved rotation, storage and escalation
+questions; never infer the answers from a clean scan.
